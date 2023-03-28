@@ -1,14 +1,8 @@
-# Faça o Download e execute o container RabbitMQ
-```sh
-$ docker run -d --hostname my-rabbitmq-server --name rabbitmq -p 5672:5672 -p 15672:15672 rabbitmq:3-management
-```
-# Faça o Download e execute o container MongoDB
+# Instalação
 ***
 ```sh
-$ ./mongodb.sh
-mongo
-mongo
-56aaa704cabf95d55416b84cc123c8d85d3724b49bed6496c556068e685eb78a
+$ cd setup/
+docker-compose up -d
 ```
 # Verifique o Download
 ***
